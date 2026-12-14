@@ -138,7 +138,7 @@ with st.sidebar:
             msg = f"Here is the file from my File-Only Chat app: {doc['name']}. Open the app here: {app_url}"
             wa_link = f"https://wa.me/?text={urllib.parse.quote(msg)}"
             st.link_button("📲 Send via WhatsApp", wa_link)
-            mail_link = f"mailto:?subject={urllib.parse.quote(f'File: {doc[chr(39)+'name'+chr(39)]}')}&body={urllib.parse.quote(msg)}"
+            mail_link = f"mailto:?subject={urllib.parse.quote('File: ' + doc['name'])}&body={urllib.parse.quote(msg)}"
             st.link_button("✉️ Send via Email", mail_link)
             st.divider()
 
