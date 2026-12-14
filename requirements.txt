@@ -3,4 +3,4 @@ PyMuPDF
 python-docx
 python-pptx
 scikit-learn
-requests
+google-generativeai
