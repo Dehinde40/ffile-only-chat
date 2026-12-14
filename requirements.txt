@@ -1,5 +1,6 @@
 streamlit
-pymupdf
+PyMuPDF
 python-docx
 python-pptx
 scikit-learn
+google-generativeai
