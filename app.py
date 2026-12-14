@@ -19,7 +19,7 @@ with st.sidebar:
     api_key = st.text_input("Paste your free Gemini API Key here", type="password")
     if api_key:
         genai.configure(api_key=api_key)
-        model = genai.GenerativeModel("gemini-2.0-flash")
+        model = genai.GenerativeModel("gemini-3.8-flash")
         st.success("Gemini key added ✅")
     else:
         st.warning("Get your free key from aistudio.google.com > Get API Key. Paste it here.")
